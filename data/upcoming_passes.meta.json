@@ -1,0 +1,11 @@
+{
+  "generated_at": "2027-01-02T11:33:44+00:00",
+  "days": 7,
+  "n_passes": 1743,
+  "sensors": {
+    "sentinel-1": 1060,
+    "sentinel-2": 275,
+    "landsat-8": 204,
+    "landsat-9": 204
+  }
+}
